@@ -1,0 +1,83 @@
+name: Build CubeEvil4 90-120 FPS
+on: workflow_dispatch
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          repository: Andiweli/CubeEvil4-Android
+          ref: "1.3.9"
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+      - name: Apply 90/120 FPS patch
+        run: |
+          base64 -d <<'EOF' | gunzip | git apply
+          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
+          EOF
+      - name: Take game libraries from the official APK
+        run: |
+          curl -fL -o /tmp/orig.apk https://github.com/Andiweli/CubeEvil4-Android/releases/download/1.3.9/CubeEvil4-1.3.9-Android.apk
+          unzip -q /tmp/orig.apk 'lib/*' 'assets/*' -d /tmp/orig
+          cd port/android-decomp/app/src/core
+          mkdir -p jniLibs assets
+          cp -r /tmp/orig/lib/* jniLibs/
+          rm jniLibs/*/libre4decomp.so jniLibs/*/libre4rvz.so jniLibs/*/libre4langpack.so
+          cp -r /tmp/orig/assets/* assets/
+      - name: Build
+        working-directory: port/android-decomp
+        run: |
+          yes | $ANDROID_HOME/cmdline-tools/latest/bin/sdkmanager --licenses > /dev/null || true
+          chmod +x gradlew
+          ./gradlew :app:assembleCoreRelease -x lintVitalAnalyzeCoreRelease -x lintVitalReportCoreRelease -x lintVitalCoreRelease
+      - name: Sign
+        run: |
+          TOOLS=$(ls -d $ANDROID_HOME/build-tools/* | sort -V | tail -1)
+          keytool -genkeypair -keystore k.jks -storepass android -keypass android -alias k -keyalg RSA -validity 10000 -dname CN=local
+          $TOOLS/zipalign -f 4 port/android-decomp/app/build/outputs/apk/core/release/*.apk aligned.apk
+          $TOOLS/apksigner sign --ks k.jks --ks-pass pass:android --out CubeEvil4-90-120.apk aligned.apk
+      - uses: actions/upload-artifact@v4
+        with:
+          name: CubeEvil4-90-120
+          path: CubeEvil4-90-120.apk
